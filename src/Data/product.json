@@ -1,0 +1,44 @@
+{
+  "products": [
+    {
+      "id": "a81b",
+      "name": "iphone 16",
+      "price": "7000",
+      "category": "Electronics",
+      "image": "https://m.media-amazon.com/images/I/712SuRmHG4L._SX679_.jpg",
+      "description": "iPhone 16 128 GB: 5G Mobile Phone with Camera Control, A18 Chip and a Big Boost in Battery Life. Works with AirPods; Ultramarine"
+    },
+    {
+      "id": "9889",
+      "name": "Macbook Air 2025",
+      "price": "83,990",
+      "category": "Electronics",
+      "image": "https://m.media-amazon.com/images/I/71CjP9jmqZL._SX679_.jpg",
+      "description": "Apple 2025 MacBook Air (13-inch, Apple M4 chip with 10-core CPU and 8-core GPU, 16GB Unified Memory, 256GB) - Midnight"
+    },
+    {
+      "id": "1885",
+      "name": "Apple iPad 11",
+      "price": "32,900",
+      "category": "Electronics",
+      "image": "https://m.media-amazon.com/images/I/61kMIKm23VL._SX522_.jpg",
+      "description": "Apple iPad 11″: A16 chip, 27.69 cm (11″) Model, Liquid Retina Display, 128GB, Wi-Fi 6, 12MP Front/12MP Back Camera, Touch ID, All-Day Battery Life — Blue"
+    },
+    {
+      "id": "e86a",
+      "name": "Too Good to Be True ",
+      "price": "239",
+      "category": "Books",
+      "image": "https://m.media-amazon.com/images/I/81jtPpBi3mL._SL1500_.jpg",
+      "description": "Too Good to Be True : A smart, funny will-they-won’t-they romance by mostlysane: A funny, smart will-they-won't-they romance by MostlySane"
+    },
+    {
+      "id": "e55a",
+      "name": "Resin Astronaut Spaceman Statue",
+      "price": "369",
+      "category": "Home Decor",
+      "image": "https://m.media-amazon.com/images/I/51k0ihjuRyL._SX679_.jpg",
+      "description": "Street27® Resin Astronaut Spaceman Statue Ornament Home Office Desktop Figurine Decors Set of 3 - Golden (Golden)"
+    }
+  ]
+}
